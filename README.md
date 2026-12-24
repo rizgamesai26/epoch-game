@@ -1,6 +1,6 @@
 # Epoch
 
-Build a people, from the Stone Age to the stars. A top-down survival strategy game by Riz Games Ai 26: gather, build, train heroes and hold out against the elves.
+Lead your people from the Stone Age to beyond. A top-down survival strategy game by Riz Games Ai 26: gather, build, train heroes and hold out against the elves.
 
 **[Get it with the Riz Games launcher](https://github.com/rickjaruiz/riz-games/releases/latest/download/RizGames-Setup.exe)** (Windows 10 or 11, 64-bit). The launcher installs Epoch and keeps it up to date.
 
